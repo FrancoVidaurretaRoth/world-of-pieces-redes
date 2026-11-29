@@ -1325,9 +1325,10 @@
       "texto": "Seguí la Senda de Luna entre arcos élficos, casas escondidas en sus claros y jardines, hasta los tres árboles gigantes de Nelulen. Conocé a sus nuevos vecinos.",
       "imagen": "imagenes/fuente/7f6ebf9032-0.jpg",
       "estado": "pendiente",
-      "intentos": 0,
+      "intentos": 1,
       "categoria": "ciudades",
-      "video": "videos/7f6ebf9032-0.mp4"
+      "video": "videos/7f6ebf9032-0.mp4",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Ar_sobXJebd-rMj0tjWTLAm\"}}"
     }
   ]
 }
