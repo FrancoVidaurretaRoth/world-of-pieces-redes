@@ -1324,11 +1324,11 @@
       "titulo": "Nelulen, la ciudad de los elfos, ahora es un sendero entre árboles",
       "texto": "Seguí la Senda de Luna entre arcos élficos, casas escondidas en sus claros y jardines, hasta los tres árboles gigantes de Nelulen. Conocé a sus nuevos vecinos.",
       "imagen": "imagenes/fuente/7f6ebf9032-0.jpg",
-      "estado": "pendiente",
-      "intentos": 2,
+      "estado": "error",
+      "intentos": 3,
       "categoria": "ciudades",
       "video": "videos/7f6ebf9032-0.mp4",
-      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Az306kfuME4BQa_csvVbiIL\"}}",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Aqc2x6efzazWeAl-ruS1wOt\"}}",
       "sin_video": true
     }
   ]
