@@ -1339,10 +1339,11 @@
       "texto": "Por las islas y en las mazmorras aparecen cofres cerrados, cada vez en otro lugar. Cada cultura los cierra a su manera: ganzúa y tensor en los de bandidos, engranajes enanos, caños de lava, una pluma que hay que guiar por adentro del cofre de las nubes, sellos élficos que se deshacen con magia o se fuerzan a palanca... y algunos muerden.",
       "imagen": null,
       "estado": "pendiente",
-      "intentos": 1,
+      "intentos": 2,
       "categoria": "objetos",
       "video": "videos/b5d5c54ff3-0.mp4",
-      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AEL5gGQpn903yYtI8RC5TuT\"}}"
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AIctoldo5euDwNzLkajsScL\"}}",
+      "sin_video": true
     },
     {
       "id": "86ca30e8b3-0",
