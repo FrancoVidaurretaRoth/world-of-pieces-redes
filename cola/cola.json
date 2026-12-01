@@ -1367,9 +1367,10 @@
       "texto": "Algunos enemigos sueltan, muy de vez en cuando, algo especial: un pergamino que te enseña una habilidad de otra clase o la Sangre de vampiro de las Catacumbas de Ventoria. Con esa sangre, la herrería forja el Colmillo sangriento, una espada a dos manos que muerde y te cura, y que se pone más roja cuanto más daño hacés.",
       "imagen": null,
       "estado": "pendiente",
-      "intentos": 0,
+      "intentos": 1,
       "categoria": "objetos",
-      "video": "videos/04aaa0c590-0.mp4"
+      "video": "videos/04aaa0c590-0.mp4",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Ay1V_YI_t10hgHPRs4jhHpz\"}}"
     },
     {
       "id": "ed1bdcbc42-0",
