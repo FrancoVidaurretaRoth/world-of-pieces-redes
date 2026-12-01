@@ -1352,11 +1352,11 @@
       "titulo": "Bronce, plata, oro y la Pieza",
       "texto": "Cada bicho que cae deja algo: un material para tus oficios y algo de valor para vender, como un cuerno de jabalí, veneno de araña o una flor sepulcral. Y el dinero ahora viene en cuatro monedas: bronce, plata, oro y la Pieza.",
       "imagen": null,
-      "estado": "pendiente",
-      "intentos": 2,
+      "estado": "error",
+      "intentos": 3,
       "categoria": "objetos",
       "video": "videos/86ca30e8b3-0.mp4",
-      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A7PXkYQPinkAAFc6YedH0fe\"}}",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AjVadclq1MY-tsfnNCWEdrL\"}}",
       "sin_video": true
     },
     {
