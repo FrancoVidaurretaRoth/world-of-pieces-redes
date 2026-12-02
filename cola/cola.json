@@ -1,5 +1,5 @@
 {
-  "ultimo_commit": "b23846204d18c95356f74a6032adaf736d780c5b",
+  "ultimo_commit": "c604124b9c2796cb6f44dea5b90f2458d3e4d6c2",
   "entradas": [
     {
       "id": "bienvenida-0",
@@ -1394,6 +1394,99 @@
       "estado": "pendiente",
       "intentos": 0,
       "categoria": "oficios"
+    },
+    {
+      "id": "ab5205952a-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-01",
+      "titulo": "Duermevela, la ciudad que da vueltas hasta el Árbol",
+      "texto": "En Oniria no se va derecho a ningún lado: la senda de Duermevela da dos vueltas y cuarto entre casas de nácar, el mercado y el templo antes de llegar al Árbol de la Memoria.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "ciudades",
+      "video": "videos/ab5205952a-0.mp4"
+    },
+    {
+      "id": "8353fc4992-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-01",
+      "titulo": "Puerto Cirro, una ciudad que se recorre como una espina de pescado",
+      "texto": "Una cubierta larguísima cruza la isla en las nubes, con casitas en ramales a los dos lados y un globo amarrado esperándote en la punta. Adentro, los pisos tienen rendijas para que el polvo se junte ahí.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "ciudades",
+      "video": "videos/8353fc4992-0.mp4"
+    },
+    {
+      "id": "f7384469cc-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-02",
+      "titulo": "Albacumbre: la subida en zigzag hasta la Gran Puerta",
+      "texto": "Desde la puerta del barrio una calle empedrada sube en curvas cerradas, cada vez más alto, hasta la boca de la montaña donde espera la Gran Puerta de los enanos.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "ciudades",
+      "video": "videos/f7384469cc-0.mp4"
+    },
+    {
+      "id": "3630d2186b-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-02",
+      "titulo": "Cuidado con los cofres que respiran",
+      "texto": "Algunos cofres cerrados son mímicos: mientras forzás la cerradura la ventana tiembla y se oye una respiración. Si no te das cuenta, te muerde y no te suelta, y después sale a pelear. Los cofres de los jefes de mazmorra ahora se abren de a dos: uno sostiene la tensión y el otro levanta los pernos.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "enemigos",
+      "video": "videos/3630d2186b-0.mp4"
+    },
+    {
+      "id": "2522417b98-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-02",
+      "titulo": "Duermevela, la ciudad que da vueltas hasta el Árbol",
+      "texto": "En Oniria no se va derecho a ningún lado: la senda de Duermevela da dos vueltas y cuarto entre casas de nácar, el mercado y el templo antes de llegar al Árbol de la Memoria.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "ciudades"
+    },
+    {
+      "id": "bfcf5330a3-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-02",
+      "titulo": "Las monturas ahora se doman de verdad",
+      "texto": "Aprendé a domar con un criador y buscá animales salvajes, raros y tranquilos. Acercate agachado sin espantarlo, leele el humor por cómo se mueve y respondé con el cuerpo, y después aguantá arriba mientras corcovea. Si se escapa, hay que perseguirlo hasta que se canse.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "monturas"
+    },
+    {
+      "id": "1964eb870a-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-02",
+      "titulo": "Forjahonda sube hasta la Gran Puerta y Puerto Escarcha tiene su puente",
+      "texto": "Forjahonda dejó la plaza: ahora una calle empedrada sube en tres terrazas entre la roca hasta la Gran Puerta. Y en Puerto Escarcha un arroyo de deshielo parte el pueblo en dos, unido por un puente de piedra.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "ciudades"
+    },
+    {
+      "id": "cb78556b51-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-02",
+      "titulo": "Puerto Escondido, la guarida de los contrabandistas en la cala",
+      "texto": "Abajo, una pasarela de tablas rodea la cala con los botes y el mercader; arriba, en la punta, la taberna del Loro Tuerto mira todo. Se sube por rampas en zigzag, y los vecinos te juran que no vieron nada.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "ciudades",
+      "video": "videos/cb78556b51-0.mp4"
     }
   ]
 }
