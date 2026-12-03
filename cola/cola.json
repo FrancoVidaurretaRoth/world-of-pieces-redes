@@ -1417,9 +1417,10 @@
       "texto": "Una cubierta larguísima cruza la isla en las nubes, con casitas en ramales a los dos lados y un globo amarrado esperándote en la punta. Adentro, los pisos tienen rendijas para que el polvo se junte ahí.",
       "imagen": null,
       "estado": "pendiente",
-      "intentos": 0,
+      "intentos": 1,
       "categoria": "ciudades",
-      "video": "videos/8353fc4992-0.mp4"
+      "video": "videos/8353fc4992-0.mp4",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AX3131G3VzQekRQ9rhyDtUq\"}}"
     },
     {
       "id": "f7384469cc-0",
