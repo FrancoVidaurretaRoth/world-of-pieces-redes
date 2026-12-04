@@ -1430,11 +1430,11 @@
       "titulo": "Albacumbre: la subida en zigzag hasta la Gran Puerta",
       "texto": "Desde la puerta del barrio una calle empedrada sube en curvas cerradas, cada vez más alto, hasta la boca de la montaña donde espera la Gran Puerta de los enanos.",
       "imagen": null,
-      "estado": "pendiente",
-      "intentos": 2,
+      "estado": "error",
+      "intentos": 3,
       "categoria": "ciudades",
       "video": "videos/f7384469cc-0.mp4",
-      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AujPdcaPxWIVyE0B-Wao4xK\"}}",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ACTstunNex8OgHjW-q50KQH\"}}",
       "sin_video": true
     },
     {
