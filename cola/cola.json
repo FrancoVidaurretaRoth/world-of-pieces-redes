@@ -1444,11 +1444,11 @@
       "titulo": "Cuidado con los cofres que respiran",
       "texto": "Algunos cofres cerrados son mímicos: mientras forzás la cerradura la ventana tiembla y se oye una respiración. Si no te das cuenta, te muerde y no te suelta, y después sale a pelear. Los cofres de los jefes de mazmorra ahora se abren de a dos: uno sostiene la tensión y el otro levanta los pernos.",
       "imagen": null,
-      "estado": "pendiente",
-      "intentos": 2,
+      "estado": "error",
+      "intentos": 3,
       "categoria": "enemigos",
       "video": "videos/3630d2186b-0.mp4",
-      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AluCLIi19q-6L8wNU_548o5\"}}",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AqlxFqDy4nVzEm5T6wJQ-T_\"}}",
       "sin_video": true
     },
     {
