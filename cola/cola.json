@@ -1491,11 +1491,11 @@
       "titulo": "Puerto Escondido, la guarida de los contrabandistas en la cala",
       "texto": "Abajo, una pasarela de tablas rodea la cala con los botes y el mercader; arriba, en la punta, la taberna del Loro Tuerto mira todo. Se sube por rampas en zigzag, y los vecinos te juran que no vieron nada.",
       "imagen": null,
-      "estado": "pendiente",
-      "intentos": 2,
+      "estado": "error",
+      "intentos": 3,
       "categoria": "ciudades",
       "video": "videos/cb78556b51-0.mp4",
-      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AU14SLDTzZaD-TJqm3udFs6\"}}",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AubSNeqUAuqqlHVoEB4r1JI\"}}",
       "sin_video": true
     }
   ]
