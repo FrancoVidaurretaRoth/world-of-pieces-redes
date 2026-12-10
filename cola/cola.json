@@ -1,5 +1,5 @@
 {
-  "ultimo_commit": "c604124b9c2796cb6f44dea5b90f2458d3e4d6c2",
+  "ultimo_commit": "5af8e1999e01020145319c8526c6a28c0817334a",
   "entradas": [
     {
       "id": "bienvenida-0",
@@ -1497,6 +1497,53 @@
       "video": "videos/cb78556b51-0.mp4",
       "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AubSNeqUAuqqlHVoEB4r1JI\"}}",
       "sin_video": true
+    },
+    {
+      "id": "9220d202f6-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-02",
+      "titulo": "Cada isla con su propia vegetación",
+      "texto": "Olivos y cipreses en Ventoria, tulipanes y girasoles en el Trébol, hongos que brillan en Lumen, flores de ceniza en las Ascuas: cada isla ahora tiene las plantas que le corresponden.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "islas",
+      "video": "videos/9220d202f6-0.mp4"
+    },
+    {
+      "id": "138b5d1c4f-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-07",
+      "titulo": "Un arroyo y cuevas en la isla del Ángel",
+      "texto": "Del Lago Sereno ahora baja un arroyo hasta el mar, con un puente de piedra en el camino al muelle. En la Colina del Alfa se abrieron dos cuevas con un cofre escondido al fondo, y la costa del oeste tiene paredes de roca.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "terreno",
+      "video": "videos/138b5d1c4f-0.mp4"
+    },
+    {
+      "id": "332282c2d4-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-07",
+      "titulo": "Un río en el bosque de Nelulen",
+      "texto": "Del Lago Lunar de Lumen ahora baja el Río de la Luna: cruza el bosque por una garganta de piedra, pasa cerca de Nelulen y llega al mar. El camino a las Ruinas élficas lo cruza por un puente de piedra.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "terreno",
+      "video": "videos/332282c2d4-0.mp4"
+    },
+    {
+      "id": "f9cc0adf33-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-09",
+      "titulo": "Cuevas escondidas en los Picos del Yunque",
+      "texto": "Las faldas de los dos picos del Yunque esconden cuevas con un cofre al fondo. Y las laderas más empinadas ahora son de roca de verdad.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "terreno"
     }
   ]
 }
