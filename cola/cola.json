@@ -1,5 +1,5 @@
 {
-  "ultimo_commit": "5af8e1999e01020145319c8526c6a28c0817334a",
+  "ultimo_commit": "7033046907beb0e3b063eeedefef1a7b8cf9fc92",
   "entradas": [
     {
       "id": "bienvenida-0",
@@ -1541,6 +1541,29 @@
       "fecha": "2026-12-09",
       "titulo": "Cuevas escondidas en los Picos del Yunque",
       "texto": "Las faldas de los dos picos del Yunque esconden cuevas con un cofre al fondo. Y las laderas más empinadas ahora son de roca de verdad.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "terreno"
+    },
+    {
+      "id": "0bec1a30e4-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-10",
+      "titulo": "Cuevas escondidas en tres islas más",
+      "texto": "La Costa de las Tormentas, las faldas del volcán de las Ascuas y una meseta del desierto de Sahrim esconden cuevas con un cofre al fondo. Se llega caminando a todas.",
+      "imagen": null,
+      "estado": "pendiente",
+      "intentos": 0,
+      "categoria": "terreno",
+      "video": "videos/0bec1a30e4-0.mp4"
+    },
+    {
+      "id": "2620d14867-0",
+      "imagen_propia": false,
+      "fecha": "2026-12-10",
+      "titulo": "El mar refleja la costa, los muelles y los barcos",
+      "texto": "Con calidad Alta y la opción Reflejos en el agua, el mar refleja la costa, los muelles y los barcos cuando andás cerca del agua.",
       "imagen": null,
       "estado": "pendiente",
       "intentos": 0,
