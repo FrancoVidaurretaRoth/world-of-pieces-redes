@@ -1506,9 +1506,10 @@
       "texto": "Olivos y cipreses en Ventoria, tulipanes y girasoles en el Trébol, hongos que brillan en Lumen, flores de ceniza en las Ascuas: cada isla ahora tiene las plantas que le corresponden.",
       "imagen": null,
       "estado": "pendiente",
-      "intentos": 0,
+      "intentos": 1,
       "categoria": "islas",
-      "video": "videos/9220d202f6-0.mp4"
+      "video": "videos/9220d202f6-0.mp4",
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"APADkx-XRMPdiBFKlt1FX9d\"}}"
     },
     {
       "id": "138b5d1c4f-0",
