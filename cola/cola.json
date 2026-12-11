@@ -1520,10 +1520,11 @@
       "texto": "Del Lago Sereno ahora baja un arroyo hasta el mar, con un puente de piedra en el camino al muelle. En la Colina del Alfa se abrieron dos cuevas con un cofre escondido al fondo, y la costa del oeste tiene paredes de roca.",
       "imagen": null,
       "estado": "pendiente",
-      "intentos": 1,
+      "intentos": 2,
       "categoria": "terreno",
       "video": "videos/138b5d1c4f-0.mp4",
-      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AF8CgrTm5zj5dPnm-RjwEmA\"}}"
+      "ultimo_error": "HTTP 400 en https://graph.facebook.com/v26.0/17841468148082209/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AX98ekUVdMxQo2rB6O8xgde\"}}",
+      "sin_video": true
     },
     {
       "id": "332282c2d4-0",
